@@ -61,12 +61,15 @@ Independent portfolio project using synthetic data. No confidential customer or 
 
 ## Project Screenshots
 
-### 1. Dashboard
+## Project Screenshots
+
+### Dashboard
 ![Dashboard](Dashboard.png)
 
-### 2. Reconciliation Summary
+### Reconciliation Summary
 ![Reconciliation Summary](Reconciliation_Summary.png)
 
-### 3. Exception Log
+### Exception Log
 ![Exception Log](Exception_Log.png)
+
 
