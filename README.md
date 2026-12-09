@@ -63,6 +63,8 @@ Independent portfolio project using synthetic data. No confidential customer or 
 
 ## Project Screenshots
 
+## Project Screenshots
+
 ### Dashboard
 ![Dashboard](Dashboard.png)
 
@@ -71,5 +73,7 @@ Independent portfolio project using synthetic data. No confidential customer or 
 
 ### Exception Log
 ![Exception Log](Exception_Log.png)
+
+
 
 
