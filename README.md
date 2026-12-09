@@ -59,6 +59,8 @@ This project demonstrates practical skills relevant to banking operations, payme
 Independent portfolio project using synthetic data. No confidential customer or bank information is included.
 ## Project Screenshots
 
+## Project Screenshots
+
 ### 1. Dashboard
 ![Dashboard](Dashboard.png)
 
@@ -67,3 +69,4 @@ Independent portfolio project using synthetic data. No confidential customer or 
 
 ### 3. Exception Log
 ![Exception Log](Exception_Log.png)
+
